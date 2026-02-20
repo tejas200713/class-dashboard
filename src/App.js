@@ -37,7 +37,7 @@ const App = () => {
       <main className="content">
         <header className="top-bar">
           <div className="brand">
-            <div className="logo">EDU<span>METRIC</span></div>
+            <div className="logo">Result <span>Analysis</span></div>
             <p className="subtitle">Real-time Academic Intelligence</p>
           </div>
           
